@@ -43,6 +43,9 @@ return {
       git = {
         ignore = false,
       },
+      notify = {
+        absolute_path = false,
+      },
     })
 
     -- set keymaps
